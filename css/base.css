@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "Sen", sans-serif;
+
+
+
+}
+
+body {
+  font-family: "Sen", sans-serif;
+
+  background-color: #fff;
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #065458;
+}
+
+.header_all{
+    background-color: #065458;
+    color: #fff;
+    padding: 0 15%;
+    padding-block: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_all p{
+    color: #fff;
+}
+.navbar_all {
+  background-color: #fff;
+  display: flex;
+  gap: 30px;
+  padding-left: 15%;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+}
+
+.logo {
+  width: 150px;
+  height: 80px;
+  background-image: url(../images/logo.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size:contain;
+}
