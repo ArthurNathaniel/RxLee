@@ -9,6 +9,6 @@
 <div class="navbar_all">
     <div class="logo"></div>
     <div class="nav_links">
-        
+        <a href="signup.php">Signup</a>
     </div>
 </div>
